@@ -2,7 +2,15 @@
 
 :small_blue_diamond: **Alliance:**
 
+- DPS: Human
+- Tank: Human
+- PvP: Gnome > Dwarf
+
 :small_blue_diamond: **Horde:**
+
+- DPS: Orc
+- Tank: Troll > Orc
+- PvP: Orc > Tauren = UD
 
 
 :question: **__What is the best leveling spec?__**
