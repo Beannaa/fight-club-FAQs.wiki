@@ -65,7 +65,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 :small_blue_diamond: **Blood Fury Scaling**
 
 
-:question: **__Abilities__**
+:star: **__Abilities__**
 
 :small_blue_diamond: **How good is Rend?**
 
