@@ -33,15 +33,19 @@ It is adviced that you stick to 2-Handed weapons as much as possible whatever th
 If you happen to have a very underlevel 2-Hander but two excellent one-handed weapons for your level then it might be worth dealing with the hit penalty but this is a case by case situation that you would have to figure on your own (or ask).
 
 :small_blue_diamond: **Weapon DPS, average damage, speed and top end**
-- Vilius should write this because it's his pet peeve of course
+
+- Vilius should write this because it's his pet peeve of course :D
 
 :small_blue_diamond: **Weapons progression**
+
 xxx
 
 :question: **__How do I gear? What stats do I focus on?__** :shield: 
 
 :small_blue_diamond: **Stats priority**
+
 xxx
 
 :small_blue_diamond: **Spirit regen**
+
 xxx
