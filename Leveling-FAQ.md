@@ -1,14 +1,21 @@
+:question: **__What is the best race for a Warrior?__**
+
+:small_blue_diamond: **Alliance:**
+
+:small_blue_diamond: **Horde:**
+
+
 :question: **__What is the best leveling spec?__**
 
 Both Arms and Fury are viable leveling specs and it mostly comes down to preferences.
 
-:small_blue_diamond: **Arms pros :**
+:small_blue_diamond: **Arms pros:**
 - Better cleave for AoE grinding and dungeons
 - Early access to Tactical Mastery for tanking and stance dancing
 - Better equiped for open world PvP on your journey to 60
 - Better suited for PvP servers
 
-:small_blue_diamond: **Fury pros :**
+:small_blue_diamond: **Fury pros:**
 - Better single target damage
 - Slightly better sustain
 - Piercing Howl is great escape tool 
@@ -36,16 +43,53 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 
 - Vilius should write this because it's his pet peeve of course :D
 
+:small_blue_diamond: **Swing reset, weapon swap GCD and aura removal**
+
 :small_blue_diamond: **Weapons progression**
 
-xxx
 
 :question: **__How do I gear? What stats do I focus on?__** :shield: 
 
 :small_blue_diamond: **Stats priority**
 
-xxx
-
 :small_blue_diamond: **Spirit regen**
 
-xxx
+:small_blue_diamond: **Blood Fury Scaling**
+
+
+:question: **__Abilities__**
+
+:small_blue_diamond: **How good is Rend?**
+
+:small_blue_diamond: **Heroic Strike vs Sunder Armor vs Hamstring Fishing**
+
+:small_blue_diamond: **What skills should I buy, where can I save money?**
+
+
+:question: **__What are the best professions for leveling__**
+
+:small_blue_diamond: **Skinning**
+
+:small_blue_diamond: **Enchanting**
+
+:small_blue_diamond: **Mining or Herbalism**
+
+:small_blue_diamond: **Engineering**
+
+
+:question: **__What is the most efficient method to level?__**
+
+- Quest XP
+- Grinding mobs on the way
+- XP per lvl
+- NPC armor sheet
+
+:small_blue_diamond: **Dungeons Grinding**
+- XP from elites
+- Group XP split
+
+
+:question: **__Macros__**
+
+
+:question: **__Addons__**
