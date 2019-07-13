@@ -24,3 +24,23 @@ You can either respec at 30 if you want access to SS (shines in cleave scenarios
 - group Arms 30-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJySyTqjrDrZr0r1r2rKrArBqmqkqCsyszsAsBqDsmsnsospqFqAsCsDsEqzs-tatbtc>
 - solo Fury 1-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsBqEs8s9s_s.qFyPyQyRqAqzs-tatbtcqHH8H9sCsDqBsZs0s1s2InyKyLqfrqrrqlryrzqerCqisYslsxsHySyTp-rIrJ>
 - *I don't want to commit to a weapon specialization because I change weapon types often, how do I fill the Arms tree up to MS?* : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjySyTrArBqmyMyNyOqhqk>
+
+:question: **__What weapons should I use?__** :crossed_swords: 
+
+:small_blue_diamond: **2-Handers vs Dual Wielding**
+It is adviced that you stick to 2-Handed weapons as much as possible whatever the talents specialization to avoid the dreadful hit penalty that comes with Dual Wielding, which is -19% chance to hit against a same level mob. (Full formula: `miss = 80% * miss_chance% + 20%`)
+If you happen to have a very underlevel 2-Hander but two excellent one-handed weapons for your level then it might be worth dealing with the hit penalty but this is a case by case situation that you would have to figure on your own (or ask).
+
+:small_blue_diamond: **Weapon DPS, average damage, speed and top end**
+- Vilius should write this because it's his pet peeve of course -
+
+:small_blue_diamond: **Weapons progression**
+xxx
+
+:question: **__How do I gear? What stats do I focus on?__** :shield: 
+
+:small_blue_diamond: **Stats priority**
+xxx
+
+:small_blue_diamond: **Spirit regen**
+xxx
