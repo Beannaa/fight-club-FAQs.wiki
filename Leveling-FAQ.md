@@ -1,4 +1,4 @@
-:question: **__What is the best race for a Warrior?__**
+:question: **__Race Choice__**
 
 :small_blue_diamond: **Alliance:**
 
@@ -13,7 +13,7 @@
 - PvP: Orc > Tauren = UD
 
 
-:question: **__What is the best leveling spec?__**
+:question: **__Leveling Spec__**
 
 Both Arms and Fury are viable leveling specs and it mostly comes down to preferences.
 
@@ -40,7 +40,7 @@ You can either respec at 30 if you want access to SS (shines in cleave scenarios
 - solo Fury 1-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsBqEs8s9s_s.qFyPyQyRqAqzs-tatbtcqHH8H9sCsDqBsZs0s1s2InyKyLqfrqrrqlryrzqerCqisYslsxsHySyTp-rIrJ>
 - *I don't want to commit to a weapon specialization because I change weapon types often, how do I fill the Arms tree up to MS?* : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjySyTrArBqmyMyNyOqhqk>
 
-:question: **__What weapons should I use?__** :crossed_swords: 
+:question: **__Weapons Choice__** :crossed_swords: 
 
 :small_blue_diamond: **2-Handers vs Dual Wielding**
 
@@ -56,7 +56,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 :small_blue_diamond: **Weapons progression**
 
 
-:question: **__How do I gear? What stats do I focus on?__** :shield: 
+:question: **__Stats__** :shield: 
 
 :small_blue_diamond: **Stats priority**
 
@@ -74,7 +74,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 :small_blue_diamond: **What skills should I buy, where can I save money?**
 
 
-:question: **__What are the best professions for leveling__**
+:question: **__Professions__**
 
 :small_blue_diamond: **Skinning**
 
@@ -85,7 +85,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 :small_blue_diamond: **Engineering**
 
 
-:question: **__What is the most efficient method to level?__**
+:question: **__XP__**
 
 - Quest XP
 - Grinding mobs on the way
