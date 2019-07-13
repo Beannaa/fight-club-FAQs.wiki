@@ -58,7 +58,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 
 :shield: **__Stats__**  
 
-:small_blue_diamond: **Stats priority**
+:small_blue_diamond: **Stats priority in leveling**
 
 :small_blue_diamond: **Spirit regen**
 
