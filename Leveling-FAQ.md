@@ -74,7 +74,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 :small_blue_diamond: **What skills should I buy, where can I save money?**
 
 
-:question: **__Professions__**
+:hammer_pick: **__Professions__**
 
 :small_blue_diamond: **Skinning**
 
@@ -97,7 +97,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 - Group XP split
 
 
-:question: **__Macros__**
+:speech_balloon: **__Macros__**
 
 
-:question: **__Addons__**
+:hammer_wrench: **__Addons__**
