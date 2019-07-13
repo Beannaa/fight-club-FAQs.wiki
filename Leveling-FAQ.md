@@ -1,1 +1,26 @@
-dsqdqsdqs
+:question: **__What is the best leveling spec?__**
+
+Both Arms and Fury are viable leveling specs and it mostly comes down to preferences.
+
+:small_blue_diamond: **Arms pros :**
+- Better cleave for AoE grinding and dungeons
+- Early access to Tactical Mastery for tanking and stance dancing
+- Better equiped for open world PvP on your journey to 60
+- Better suited for PvP servers
+
+:small_blue_diamond: **Fury pros :**
+- Better single target damage
+- Slightly better sustain
+- Piercing Howl is great escape tool 
+- Better suited for PvE servers
+
+The recommended Fight Club's leveling spec is to start with 5/5 Cruelty in the Fury tree before moving to the Arms tree, progressing towards key talents such as Improved Overpower (OP), Sweeping Strikes (SS), Axe Specialization and Mortal Strike (MS).
+You can either respec at 30 if you want access to SS (shines in cleave scenarios) or at 40 for MS which is a major increase to your damage output.
+
+:ballot_box_with_check:  **Here are a few exemples of builds :**
+- solo Arms 1-39 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsByKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjrDrZr0r1>
+- solo Arms 40-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzrArBqisYqmslsxsHySyTp-rIqjrDrZr0r1r2qhrwIhrJqkqCsyszsAsBqDsmsnsospqFyPyQyRqAqzs-tatbtc>
+- group Arms 1-29 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsByKyLqfrqrrqlryrzqerCqisYslsxsH>
+- group Arms 30-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJySyTqjrDrZr0r1r2rKrArBqmqkqCsyszsAsBqDsmsnsospqFqAsCsDsEqzs-tatbtc>
+- solo Fury 1-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsBqEs8s9s_s.qFyPyQyRqAqzs-tatbtcqHH8H9sCsDqBsZs0s1s2InyKyLqfrqrrqlryrzqerCqisYslsxsHySyTp-rIrJ>
+- *I don't want to commit to a weapon specialization because I change weapon types often, how do I fill the Arms tree up to MS?* : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjySyTrArBqmyMyNyOqhqk>
