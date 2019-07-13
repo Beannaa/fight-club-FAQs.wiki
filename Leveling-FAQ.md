@@ -1,4 +1,4 @@
-:question: **__Race Choice__**
+:mega: **__Race Choice__**
 
 :small_blue_diamond: **Alliance:**
 
@@ -13,7 +13,7 @@
 - PvP: Orc > Tauren = UD
 
 
-:question: **__Leveling Spec__**
+:hourglass: **__Leveling Spec__**
 
 Both Arms and Fury are viable leveling specs and it mostly comes down to preferences.
 
@@ -100,4 +100,4 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 :speech_balloon: **__Macros__**
 
 
-:tools: **__Addons__**
+:gear: **__Addons__**
