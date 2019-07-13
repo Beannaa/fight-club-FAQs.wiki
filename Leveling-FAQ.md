@@ -40,7 +40,7 @@ You can either respec at 30 if you want access to SS (shines in cleave scenarios
 - solo Fury 1-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsBqEs8s9s_s.qFyPyQyRqAqzs-tatbtcqHH8H9sCsDqBsZs0s1s2InyKyLqfrqrrqlryrzqerCqisYslsxsHySyTp-rIrJ>
 - *I don't want to commit to a weapon specialization because I change weapon types often, how do I fill the Arms tree up to MS?* : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjySyTrArBqmyMyNyOqhqk>
 
-:question: **__Weapons Choice__** :crossed_swords: 
+:crossed_swords: **__Weapons Choice__** 
 
 :small_blue_diamond: **2-Handers vs Dual Wielding**
 
@@ -56,7 +56,7 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 :small_blue_diamond: **Weapons progression**
 
 
-:question: **__Stats__** :shield: 
+:shield: **__Stats__**  
 
 :small_blue_diamond: **Stats priority**
 
