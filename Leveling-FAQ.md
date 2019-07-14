@@ -64,7 +64,15 @@ You can either respec at 30 if you want access to SS (shines in cleave scenarios
 - group Arms 1-29 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsByKyLqfrqrrqlryrzqerCqisYslsxsH>
 - group Arms 30-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJySyTqjrDrZr0r1r2rKrArBqmqkqCsyszsAsBqDsmsnsospqFqAsCsDsEqzs-tatbtc>
 - solo Fury 1-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsBqEs8s9s_s.qFyPyQyRqAqzs-tatbtcqHH8H9sCsDqBsZs0s1s2InyKyLqfrqrrqlryrzqerCqisYslsxsHySyTp-rIrJ>
-- *I don't want to commit to a weapon specialization because I change weapon types often, how do I fill the Arms tree up to MS?* : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjySyTrArBqmyMyNyOqhqk>
+
+:question: *I don't want to commit to a weapon specialization because I change weapon types often, how do I fill the Arms tree up to MS?*
+
+<https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjySyTrArBqmyMyNyOqhqk>
+
+:question: *Should I spec into Prot to tank dungeons while leveling?*
+
+Absolutely not, elites in Classic don't do a lot of damage and you will do a much better job at keeping aggro in the early levels with your Arms spec thanks to more rage generation and better cleave potential.
+
 
 :crossed_swords: **__Weapons Choice__** 
 
