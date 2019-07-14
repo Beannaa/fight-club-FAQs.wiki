@@ -2,11 +2,32 @@
 
 :small_blue_diamond: **Alliance:**
 
-- DPS: Human
-- Tank: Human
-- PvP: Gnome > Dwarf
+- **Human: :dagger: 5/5 :shield: 5/5 :crossed_swords: 1/5** *[Best choice for PvE]*
+
+Human is the obvious choice for PvE DPS and Tanking due to Sword and Mace specializations. The bonus weapon skill from these racials amounts to a solid DPS and TPS increase through more hit chance (3% hit) and a reduced penalty on glancing blows (35% -> 15%). Weapon specializations also increase your crit chance in PvP by a small amount (0.2%), however Perception is not the most useful racial for a Warrior in PvP.
+
+- **Gnome: :dagger: 1/5 :shield: 1/5 :crossed_swords: 5/5** *[Best choice for PvP]*
+
+Gnome doesn't really bring anything to a Warrior in PvE outside of some very niche usage of Escape Artist, however it is a very strong PvP racial for the Warrior class that is very susceptible to movement impairing effects in a variety of matchups.
+ 
+- **Dwarf: :dagger: 0/5 :shield: 2/5 :crossed_swords: 4/5**
+
+Dwarf doesn't have any useful racial for PvE DPS and the Stoneform is a minor cooldown to increase damage mitigation as a tank, however it is the strongest racial to counter rogues in PvP.
+
+**- Night Elf: :dagger: 0/5 :shield: 2/5 :crossed_swords: 2/5**
+
+Night Elf doesn't have any useful racial for PvE DPS and the increased dodge chance is pretty minor relative to your total mitigation as a tank. Shadowmeld is a decent utility for open world in case you need to hide from someone or afk but it doesn't suit the playstyle and role of a Warrior in PvP that is supposed to provide his Mortal Strike to the attacking team and not sit in defense in stealth.
+
 
 :small_blue_diamond: **Horde:**
+
+- **Orc: :dagger: 5/5 :shield: 4/5 :crossed_swords: 5/5** *[Best choice overall]*
+
+Orc is the best race for PvE DPS by long shot thanks to Blood Fury, a strong offensive cooldown that will do wonder when paired with your own warrior cooldowns and crusader procs, but more importantly due to Axe specialization providing additional hit chance (3% hit) and a reduced penalty on glancing blows (35% -> 15%). Hardiness is also the best PvP racial overall, increasing your chance to resist stuns by an additional 25% which is useful against pretty much every single matchup and can often be the difference between a victory and a defeat.
+
+- **Troll: :dagger: 4/5 :shield: 5/5 :crossed_swords: 1/5** *[Best TPS]*
+
+Trolls is considered the best choice for a main tank in a high-end guild due to the Berserking racial providing a substantial increase in snap threat on pull with 10 seconds of increased haste. Berserking is also a decent DPS cooldown when paired with your other warrior cooldowns. If you are not the main tank of your raid however, you should probably pick Orc for a more versatile playstyle and the bonus Axe spacialization when wielding utility weapons such as Annihilator or Nightfall. Berserkering doesn't do a lot for you in a PvP situation where 
 
 - DPS: Orc
 - Tank: Troll > Orc
