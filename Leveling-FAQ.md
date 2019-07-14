@@ -23,7 +23,7 @@ Night Elf doesn't have any useful racial for PvE DPS and the increased dodge cha
 
 - **Orc: :dagger: 5/5 :shield: 4/5 :crossed_swords: 5/5** *[Best choice overall]*
 
-Orc is the best race for PvE DPS thanks to Blood Fury, especially paired with your own warrior cooldowns and crusader procs, but more importantly due to Axe specialization providing additional hit chance (3% hit), reduced dodges (-0.5%) and a reduced penalty on glancing blows (35% -> 15%). Axe specialization is also decent for a Tank TPS but keep in mind most of the good tank axes drop in phase 3. Orc also makes the best off-tanks to wield utility weapons such as Annihilator or Nightfall for your raid debuffs.
+Orc is the best race for PvE DPS thanks to Blood Fury, especially paired with your own warrior cooldowns and crusader procs, but more importantly due to Axe specialization providing additional hit chance (3% hit), reduced dodges (-0.5%) and a reduced penalty on glancing blows (35% -> 15%). Axe specialization is also decent for a Tank TPS but keep in mind most of the good tank axes drop after phase 2. Orc also makes the best off-tanks to wield utility weapons such as Annihilator or Nightfall for your raid debuffs.
 Hardiness is the best PvP racial overall, strong against every single matchup and can completely shift a duel in your favor.
 
 - **Troll: :dagger: 4/5 :shield: 5/5 :crossed_swords: 1/5** *[Best TPS]*
