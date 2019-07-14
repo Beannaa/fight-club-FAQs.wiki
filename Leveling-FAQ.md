@@ -4,7 +4,7 @@
 
 - **Human: :dagger: 5/5 :shield: 5/5 :crossed_swords: 1/5** *[Best choice for PvE]*
 
-Human is the obvious choice for PvE DPS and Tanking due to Sword and Mace specializations. The bonus weapon skill from these racials amounts to a solid DPS and TPS increase through more hit chance (3% hit) and a reduced penalty on glancing blows (35% -> 15%). Weapon specializations also increase your crit chance in PvP by a small amount (0.2%), however Perception is not the most useful racial for a Warrior in PvP.
+Human is the obvious choice for PvE DPS and Tanking due to Sword and Mace specializations. The bonus weapon skill from these racials amounts to a substancial DPS and TPS increase through more hit chance (3% hit) and a reduced penalty on glancing blows (35% -> 15%). Weapon specializations also increase your crit chance in PvP by a small amount (0.2%), however Perception is not the most useful racial for a Warrior in PvP.
 
 - **Gnome: :dagger: 1/5 :shield: 1/5 :crossed_swords: 5/5** *[Best choice for PvP]*
 
@@ -23,15 +23,20 @@ Night Elf doesn't have any useful racial for PvE DPS and the increased dodge cha
 
 - **Orc: :dagger: 5/5 :shield: 4/5 :crossed_swords: 5/5** *[Best choice overall]*
 
-Orc is the best race for PvE DPS by long shot thanks to Blood Fury, a strong offensive cooldown that will do wonder when paired with your own warrior cooldowns and crusader procs, but more importantly due to Axe specialization providing additional hit chance (3% hit) and a reduced penalty on glancing blows (35% -> 15%). Hardiness is also the best PvP racial overall, increasing your chance to resist stuns by an additional 25% which is useful against pretty much every single matchup and can often be the difference between a victory and a defeat.
+Orc is the best race for PvE DPS by long shot thanks to Blood Fury, a strong offensive cooldown that will do wonders when paired with your own warrior cooldowns and crusader procs, but more importantly due to Axe specialization providing additional hit chance (3% hit) and a reduced penalty on glancing blows (35% -> 15%). Axe specialization is also decent for a Tank TPS thanks to all the aforementioned bonuses, however keep in mind most of the good tank axes drop in phase 3. Orc also makes the best off-tanks to wield utility weapons such as Annihilator or Nightfall for your raid debuffs.
+Hardiness is the best PvP racial overall, increasing your chance to resist stuns by an additional 25% which is useful against pretty much every single matchup and can often be the difference between a victory and a defeat.
 
 - **Troll: :dagger: 4/5 :shield: 5/5 :crossed_swords: 1/5** *[Best TPS]*
 
-Trolls is considered the best choice for a main tank in a high-end guild due to the Berserking racial providing a substantial increase in snap threat on pull with 10 seconds of increased haste. Berserking is also a decent DPS cooldown when paired with your other warrior cooldowns. If you are not the main tank of your raid however, you should probably pick Orc for a more versatile playstyle and the bonus Axe spacialization when wielding utility weapons such as Annihilator or Nightfall. Berserkering doesn't do a lot for you in a PvP situation where 
+Trolls is considered the best choice for a main tank in a high-end guild due to the Berserking racial providing a substantial increase in snap threat on pull. Berserking is also a decent DPS cooldown when paired with your other warrior cooldowns but difficult to get the maximum haste increase in most situations. If you are an off-tank however, you should probably pick Orc for a more versatile playstyle and the bonus Axe spacialization when wielding utility weapons such as Annihilator or Nightfall. Berserkering doesn't do a lot for you in a PvP situation. 
 
-- DPS: Orc
-- Tank: Troll > Orc
-- PvP: Orc > Tauren = UD
+- **Tauren: :dagger: 0/5 :shield: 3/5 :crossed_swords: 4/5**
+
+Tauren doesn't have any useful racial for PvE DPS but War Stomp is a nice CC for dungeons or raid trash mobs, especially for a tank as it helps you stabilize for a couple seconds. Endurance is a decent racial but very minor relative to your total health and boss damage. When it comes to PvP, Tauren benefits from a hidden range increase as a consequence for his larger hitbox, but in truth the increased melee range (6.95 yards) doesn't do a whole lot for you in PvP in vanilla as it mostly comes into play against almost-impossible matchups and your deadzone is slightly bigger to compensate (6.6 yards) which makes escaping your deadzone to intercept a bit harder. War Stomp however remains a very good cooldown, especially in group PvP and the bonus health is pretty solid overall.
+
+- **Undead: :dagger: 1/5 :shield: 1/5 :crossed_swords: 3/5**
+
+Will of the Forsaken is redundant with a warrior's native ability to break out of fears, however you could sometimes find a niche usage in an encounter where Berserker Rage and Death Wish wouldn't be enough. That being said, WotF is pretty strong when it comes to PvP as it lets you break out of sleeps or charms - which you can't get rid of with a warrior's PvP insignia - and makes Undead a solid choice for a a couple of matchups. 
 
 
 :hourglass: **__Leveling Spec__**
