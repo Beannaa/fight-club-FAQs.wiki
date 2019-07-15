@@ -67,7 +67,7 @@ You can either respec at 30 if you want access to SS (shines in cleave scenarios
 
 :question: *I don't want to commit to a weapon specialization because I change weapon types often, how do I fill the Arms tree up to MS?*
 
-<https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjySyTrArBqmyMyNyOqhqk>
+<https://classicdb.ch/?talent#LVGxdAbo0k>
 
 :question: *Should I spec into Prot to tank dungeons while leveling?*
 
