@@ -89,6 +89,9 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 
 :small_blue_diamond: **Weapons progression**
 
+:small_blue_diamond: **Whirlwind Axe?**
+
+
 
 :shield: **__Stats__**  
 
