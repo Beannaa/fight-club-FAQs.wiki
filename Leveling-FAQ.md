@@ -91,6 +91,10 @@ If you happen to have a very underlevel 2-Hander but two excellent one-handed we
 
 :small_blue_diamond: **Whirlwind Axe?**
 
+You've certainly seen a dozen guides advising getting the **Whirlwind Axe** at lvl 30 to boost your leveling experience but this is a major noob trap.
+While it is true that the Whirlwind Axe is an amazing weapon that you can *technically* get as early as lvl 30, the whole quests chain is a massive time investment and impossible to fulfill as a solo warrior before lvl 36-37 if you don't get external help.
+If you are a fast leveler ahead of the pack, you will have a hard time convincing other speed levelers to sacrifice several hours of their progression. By the time you could get the WW Axe by your own means, other, more accessible options would be available to you so we advice skipping the Whirlwind Weapons chain entirely.
+If you are a slow leveler that is no concern to you because you could buy the charms from higher level players grinding the Arathi elementals and/or ask the help of a lvl 60 player to make quick work of Cyclonian.
 
 
 :shield: **__Stats__**  
