@@ -119,7 +119,11 @@ If you are a slow leveler that is no concern to you because you could buy the ch
 
 :small_blue_diamond: **Skinning**
 
+Skinning is an easy way to generate a bit of liquid gold early into the game by vendoring leather stacks and hides to NPCs in order to boost your income and buy bags, skills and weapon upgrades. It's a very easy profession to level as you go and only takes a minimal amount of time skinning each beast you kill to transform into gold. While it was mostly a private servers' leveling trick, it's been common knowledge for a long time now so do not expect to make money selling your mats at the AH, since a ton of players will level with skinning and thus most leather types will hit vendor price from the get go.
+
 :small_blue_diamond: **Enchanting**
+
+Enchanting is another profession that is favorable to fast levelers, since you do not need to invest any time into it. All you need is 1/300 enchanting to disenchant any item in the game. Based on your server's AH prices, it can sometimes be more profitable to disenchant green or blue quest gear as well as your random green drops rather than selling them to an NPC.
 
 :small_blue_diamond: **Mining or Herbalism**
 
@@ -134,7 +138,7 @@ If you are a slow leveler that is no concern to you because you could buy the ch
 - NPC armor sheet
 
 :small_blue_diamond: **Dungeons Grinding**
-- XP from elites
+- XP from elites +25%
 - Group XP split
 
 
