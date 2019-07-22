@@ -110,6 +110,10 @@ If you are a slow leveler that is no concern to you because you could buy the ch
 
 :small_blue_diamond: **How good is Rend?**
 
+:small_blue_diamond: **What is Hamstring Kiting?**
+
+Hamstring Kiting means you're using the slow effect of Hamstring to run out of melee reach of the mob you're attacking between your swings to avoid taking unnecessary damage, and only dip back into melee reach to land your next swing, often paired with another instant attack such as Rend, Overpower, Mortal Strike, etc. It's a great technique to reduce incoming damage and thus your downtimse to regen between pulls, although more popular on private servers than on Classic where mobs do less damage.
+
 :small_blue_diamond: **Heroic Strike vs Sunder Armor vs Hamstring Fishing**
 
 :small_blue_diamond: **What skills should I buy, where can I save money?**
