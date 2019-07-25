@@ -138,6 +138,9 @@ Enchanting is another profession that is favorable to fast levelers, since you d
 
 - Quest XP
 - Grinding mobs on the way
+
+In Classic WoW, grinding mobs gives a pretty decent chunk of XP compared to quests, especially in the early levels. This is why you should always try to charge and kill mobs on your way from one location to another, for exemple when you're running towards your next quest objective, as these few extra mobs add up and will help you keep up in levels with your quests progression. 
+
 - XP per lvl
 - NPC armor sheet
 
