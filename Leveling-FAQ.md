@@ -98,6 +98,25 @@ While leveling vs even level mobs, this would only make about 1% difference beca
 
 :small_blue_diamond: **Weapons progression**
 
+If dungeon leveling (horde):
+
+MinLevel|Weapon|Source
+:---:|:---:|:---:
+3|Large Axe|vendor
+9|Tabar|vendor
+9|Axe of Orgrimmar|RFC quest "Hidden Enemies"
+11|Crescent Staff|WC quest "Leaders of the Fang"
+20|Living Root|WC - Verdan the Everliving
+21|Odo's Ley Staff|SFK - Odo the Blindwatcher
+24|Rod of the Sleepwalker|BFD - Kelris
+26|Strike of the Hydra|BFD - Aku'mai
+29|Corpsemaker|RFK - Ramtusk
+34|Illusionary Rod|SM (library) - Arcanist Doan
+37|Ravager|SM (armory) - Herod
+44|The Rockpounder|Ulda - Archaedas
+45|Resurgence Rod|Mara quest "Corruption of Earth and Seed"
+54|Dreadforge Retaliator|BRD - Emperor
+
 :small_blue_diamond: **Whirlwind Axe?**
 
 You've certainly seen a dozen guides advising getting the **Whirlwind Axe** at lvl 30 to boost your leveling experience but this is a major noob trap.
