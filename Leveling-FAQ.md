@@ -81,9 +81,18 @@ Absolutely not, elites in Classic don't do a lot of damage and you will do a muc
 It is adviced that you stick to 2-Handed weapons as much as possible whatever the talents specialization to avoid the dreadful hit penalty that comes with Dual Wielding, which is -19% chance to hit against a same level mob. (Full formula: `miss = 80% * miss_chance% + 20%`)
 If you happen to have a very underlevel 2-Hander but two excellent one-handed weapons for your level then it might be worth dealing with the hit penalty but this is a case by case situation that you would have to figure on your own (or ask).
 
-:small_blue_diamond: **Weapon DPS, average damage, speed and top end**
+:small_blue_diamond: How to choose between two weapons?
 
-- Vilius should write this because it's his pet peeve of course :D
+White damage is not normalized, but most yellow damage is.  So choosing between two weapons depend on the relative proportion of white and yellow damage.  When starting out leveling, white damage will dominate for a long time, so all you should look at is weapon tooltip DPS (setting aside extra stats).
+
+If/when yellow damage starts to dominate, then you should choose a weapon based on maximizing the normalized part of the damage formula, which is based on the average tooltip damage of the weapon.  This is literally (bottom end + top end) / 2.  For example, Arcanite Reaper has a damage range of 153 to 256, so the average tooltip damage is 204.5.  Another example, Crystal Spiked Maul, has a damage range of 168 to 252, so the average tooltip damage is 210, therefore on average the Maul will out-damage the Reaper (again ignoring extra stats and weapon racials).  This is a good example of why looking at just the top end number (256 vs 252) can lead you to making a wrong choice.  Reaper's top end is higher, but on average it does less damage.  This is even more true because attack rolls are not uniformly distributed, but follow something closer to a bell curve, meaning values near the top and bottom end are much less likely than values near the average.
+
+This is where "slower is better" for normalized attacks comes from, and it's usually good advice.  All other things being equal, a slower weapon will have higher average damage.  But if the slower weapon is slightly lower dps than the faster weapon, the only way to be sure of the correct choice is to look at the average damage.
+
+:small_blue_diamond: Should I always pick weapons that match my racial ability?
+
+While leveling vs even level mobs, this would only make about 1% difference because the glance penalty is the same for +0 and +5 weapon skill vs even level, and the other benefits make small difference.  So just choose based on the rules above. 
+ Weapon skill is a far more powerful factor in raids, especially vs bosses.
 
 :small_blue_diamond: **Swing reset, weapon swap GCD and aura removal**
 
