@@ -164,18 +164,29 @@ Enchanting is another profession that is favorable to fast levelers, since you d
 
 :small_blue_diamond: **Mining or Herbalism**
 
+Mining and Herbalism are decent gold making professions in the long run, however difficult to maintain while leveling because of the limited amount of nodes per map and severe competition from other players. Unless you're prepared to pause your leveling for a couple hours here and there in order to power level your Mining or Herbalism skill, your profession will fall behind pretty quickly before it even became profitable. 
+
 :small_blue_diamond: **Engineering**
+
+Engineering is a must have profession for any serious player at max level, both for PvE and PvP. In PvP, it complements the Warrior kit with much needed mobility options such as the Rocket Helm and the Rocket Boots, as well as Reflectors to counter Deathcoils, traps and novas, and obviously the grenades for a ranged stun. In PvE, the Force Reactive Disk is an amazing AoE tanking shield alongside the variety of dynamites that will help you generate AoE threat on pulls, the Battle Chicken and Dragonling are solid DPS trinkets and more importantly the Sapper Charges are mandatory for many raid encounters' advanced strategies.
 
 
 :question: **__XP__**
 
+As a solo player or leveling duo, the usual recommended method of leveling is a good balance of questing, grinding and dungeons.  
 - Quest XP
 - Grinding mobs on the way
 
 In Classic WoW, grinding mobs gives a pretty decent chunk of XP compared to quests, especially in the early levels. This is why you should always try to charge and kill mobs on your way from one location to another, for exemple when you're running towards your next quest objective, as these few extra mobs add up and will help you keep up in levels with your quests progression. 
 
-- XP per lvl
-- NPC armor sheet
+- XP required for each lvl
+https://i.imgur.com/l30j8qg.png
+- %XP per level difference
+https://i.imgur.com/jguPIYP.png
+- Mobs levels by zone
+https://imgur.com/a/hg6VI#wXMzT3T
+- Armor and Health values per mob type
+https://docs.google.com/spreadsheets/d/1f627xZlZ3x9tRAJwfCNmVMk85v6aTVZhO2_lTDCu0us/edit#gid=0
 
 :small_blue_diamond: **Dungeons Grinding**
 - XP from elites +25%
@@ -184,5 +195,34 @@ In Classic WoW, grinding mobs gives a pretty decent chunk of XP compared to ques
 
 :speech_balloon: **__Macros__**
 
+Stances: 1 = Battle Stance, 2 = Defensive Stance, 3 = Berserker Stance
+
+To start your auto-attack swing from any bind, simply add this line to all yours macros```/startattack```
+
+To change weapons between your usual 2 Hander and your Sword and Board setup```/equip 2H
+/equip 1H
+/equip Shield```
+
+Change your stance to Battle Stance if not already, then cast Overpower or Charge```/cast [nostance:1] Battle Stance; Overpower```
+```/cast [nostance:1] Battle Stance; Charge```
+
+Change your stance to Berserker Stance if not already, then cast Intercept or Pummel ```/cast [nostance:3] Berserker Stance; Intercept```
+```/cast [nostance:3] Berserker Stance; Pummel```
+
+Equip Sword and Board then cast Shield Bash```/equip 1H
+/equip Shield
+/cast Shield Bash```
+
+Equip Sword and Board then change to Defensive Stance if not already in order to cast Shield Wall```/equip 1H
+/equip Shield
+/cast [nostance:2] Defensive Stance; Shield Wall```
+
+AoE Taunt with LIP to save a dire situation```#showtooltip Challenging Shout
+/use [mod:shift] Limited Invulnerability Potion
+/cast Challenging Shout```
+
 
 :gear: **__Addons__**
+
+- Swing timer
+- Boss mod
