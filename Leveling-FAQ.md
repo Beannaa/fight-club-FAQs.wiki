@@ -147,6 +147,11 @@ If you are a slow leveler that is no concern to you because you could buy the ch
 
 Hamstring Kiting means you're using the slow effect of Hamstring to run out of melee reach of the mob you're attacking between your swings to avoid taking unnecessary damage, and only dip back into melee reach to land your next swing, often paired with another instant attack such as Rend, Overpower, Mortal Strike, etc. It's a great technique to reduce incoming damage and thus your downtimse to regen between pulls, although more popular on private servers than on Classic where mobs do less damage.
 
+:small_blue_diamond: **What does Sitting for Enrage mean?**
+
+Back in vanilla you could, for a brief time before it was patched, control the uptime of your Enrage buff by sitting when your target was about to strike you in order to guarantee this next hit would be a crit and proc Enrage (and/or Blood Craze). This mechanic stayed relevant for private servers over the years and the "sit crit" technique was very popular among warriors, especially during leveling.
+However, the Classic beta showed that talents such as Enrage and Blood Craze would not trigger from a crit when intentionally setting. That being said, you can still actually use this technique in a slightly modified way, by exploiting the batching windows of the client. If you sit, get hit (crit) and stand back up and move within the same batch, the game will register the crit and see you standing when the batch happens so it will proc both Enrage and Blood Craze.
+
 :small_blue_diamond: **Heroic Strike vs Sunder Armor vs Hamstring Fishing**
 
 :small_blue_diamond: **What skills should I buy, where can I save money?**
