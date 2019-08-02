@@ -36,7 +36,7 @@ Tauren doesn't have any useful racial for PvE DPS but War Stomp is a nice CC for
 
 - **Undead: :dagger: 1/5 :shield: 1/5 :crossed_swords: 3/5**
 
-Will of the Forsaken is redundant with a warrior's native ability to break out of fears, however you could sometimes find a niche usage in an encounter where Berserker Rage and Death Wish wouldn't be enough. That being said, WotF is pretty strong when it comes to PvP as it lets you break out of sleeps or charms - which you can't get rid of with a warrior's PvP insignia - and makes Undead a solid choice for a a couple of matchups. 
+Will of the Forsaken is redundant with a warrior's native ability to break out of fears, however you could sometimes find a niche usage in an encounter where Berserker Rage and Death Wish wouldn't be enough. That being said, WotF is pretty strong when it comes to PvP as it lets you break out of sleeps or charms - which you can't get rid of with a warrior's PvP insignia - and makes Undead a solid choice for a couple of matchups. 
 
 
 :hourglass: **__Leveling Spec__**
