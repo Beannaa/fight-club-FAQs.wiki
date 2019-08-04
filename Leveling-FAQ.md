@@ -204,23 +204,35 @@ Stances: 1 = Battle Stance, 2 = Defensive Stance, 3 = Berserker Stance
 
 To start your auto-attack swing from any bind, simply add this line to all yours macros```/startattack```
 
-To change weapons between your usual 2 Hander and your Sword and Board setup```/equip 2H
-/equip 1H
-/equip Shield```
+To change weapons between your 2 Hander, your Sword and Board and your Dual Wield setups```/eq [worn:one-hand,nomod] 2H
+/eq [worn:two-hand] 1H
+/eq [noworn:shield,nomod] Shield
+/equipslot 17 [worn:one-hand,mod] Off-hand```
 
-Change your stance to Battle Stance if not already, then cast Overpower or Charge```/cast [nostance:1] Battle Stance; Overpower```
-```/cast [nostance:1] Battle Stance; Charge```
+Change your stance to Battle Stance if not already, then cast Overpower or Charge```#showtooltip Overpower
+/cast [nostance:1] Battle Stance
+/cast [stance:1] Overpower```
+```#showtooltip Charge
+/cast [nostance:1] Battle Stance
+/cast [stance:1] Charge```
 
-Change your stance to Berserker Stance if not already, then cast Intercept or Pummel ```/cast [nostance:3] Berserker Stance; Intercept```
-```/cast [nostance:3] Berserker Stance; Pummel```
+Change your stance to Berserker Stance if not already, then cast Intercept or Pummel ```#showtooltip Intercept
+/cast [nostance:3] Berserker Stance
+/cast [stance:3] Intercept```
+```#showtooltip Pummel
+/cast [nostance:3] Berserker Stance
+/cast [stance:3] Pummel```
 
-Equip Sword and Board then cast Shield Bash```/equip 1H
-/equip Shield
-/cast Shield Bash```
+Equip Sword and Board then cast Shield Bash```#showtooltip Shield Bash
+/eq [noworn:shield] 1H
+/eq [noworn:shield] Shield
+/cast [worn:shield] Shield Bash```
 
-Equip Sword and Board then change to Defensive Stance if not already in order to cast Shield Wall```/equip 1H
-/equip Shield
-/cast [nostance:2] Defensive Stance; Shield Wall```
+Equip Sword and Board then change to Defensive Stance if not already in order to cast Shield Wall```#showtooltip Shield Wall
+/eq [noworn:shield] 1H
+/eq [noworn:shield] Shield
+/cast [nostance:2] Defensive Stance
+/cast [worn:shield] Shield Wall```
 
 AoE Taunt with LIP to save a dire situation```#showtooltip Challenging Shout
 /use [mod:shift] Limited Invulnerability Potion
