@@ -59,8 +59,8 @@ The recommended Fight Club's leveling spec is to start with 5/5 Cruelty in the F
 You can either respec at 30 if you want access to SS (shines in cleave scenarios) or at 40 for MS which is a major increase to your damage output.
 
 :ballot_box_with_check:  **Here are a few exemples of builds :**
-- solo Arms 1-39 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsByKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJrKrLqjrDrZr0r1>
-- solo Arms 40-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzrArBqisYqmslsxsHySyTp-rIqjrDrZr0r1r2qhrwIhrJqkqCsyszsAsBqDsmsnsospqFyPyQyRqAqzs-tatbtc>
+- solo Arms 1-39 : <https://bobo-talents.aerobaticapp.com/?c=warrior&t=qCsyszsAsBqfrqrryKyLqerCqlryrzqisYslsxsHp-rIrJrKrLqjrDrZr0r1>
+- solo Arms 40-60 : <https://bobo-talents.aerobaticapp.com/?c=warrior&t=qfrqrryKyLqerCqlryrzqisYslsxsHp-rIrJrArBqjrDrZr0r1r2qhrwIhqmqkqCsyszsAsBqDsmsnsospqFyPyQyRqAqzs-tatbtc>
 - group Arms 1-29 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsByKyLqfrqrrqlryrzqerCqisYslsxsH>
 - group Arms 30-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=yKyLqfrqrrqlryrzqerCqisYslsxsHp-rIrJySyTqjrDrZr0r1r2rKrArBqmqkqCsyszsAsBqDsmsnsospqFqAsCsDsEqzs-tatbtc>
 - solo Fury 1-60 : <https://bobo-talents.aerobaticapp.com/?class=warrior&talents=qCsyszsAsBqEs8s9s_s.qFyPyQyRqAqzs-tatbtcqHH8H9sCsDqBsZs0s1s2InyKyLqfrqrrqlryrzqerCqisYslsxsHySyTp-rIrJ>
