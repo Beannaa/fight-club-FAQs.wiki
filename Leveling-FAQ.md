@@ -143,6 +143,8 @@ If you are a slow leveler that is no concern to you because you could buy the ch
 
 :small_blue_diamond: **How good is Rend?**
 
+Vs single target, rend has great DPR (damage per rage), even untalented as long as the mob lives long enough for all ticks to happen.  It is second only to Overpower.  Rend is a great at the start of the fight, but usually not worth refreshing after it drops off.  Note that rend counts as a bleed and therefore ignores armor, but won't work against elementals, mechanicals, and certain types of undead mobs (skeletons).
+
 :small_blue_diamond: **What is Hamstring Kiting?**
 
 Hamstring Kiting means you're using the slow effect of Hamstring to run out of melee reach of the mob you're attacking between your swings to avoid taking unnecessary damage, and only dip back into melee reach to land your next swing, often paired with another instant attack such as Rend, Overpower, Mortal Strike, etc. It's a great technique to reduce incoming damage and thus your downtimse to regen between pulls, although more popular on private servers than on Classic where mobs do less damage.
