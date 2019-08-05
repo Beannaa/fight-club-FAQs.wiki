@@ -138,6 +138,7 @@ If you are a slow leveler that is no concern to you because you could buy the ch
 
 :small_blue_diamond: **Blood Fury Scaling**
 
+Blood Fury scales with +strength bonuses from gear and buffs, but does not scale with +AP bonuses from gear/buffs.
 
 :star: **__Abilities__**
 
